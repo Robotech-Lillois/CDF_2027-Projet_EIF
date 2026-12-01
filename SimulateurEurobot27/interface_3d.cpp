@@ -1,6 +1,7 @@
 // EUROBOT 2027 - V3 : simulateur 3D raylib, autonome, SANS Webots.
 // Le modele de comportement est dans robot_core.hpp : ce fichier ne decide pas des missions.
 // Compilation Debian : g++ -std=c++17 -O2 interface_3d.cpp -o eurobot -lraylib -lGL -lm -lpthread -ldl -lrt -lX11
+//Compilation MacOs : clang++ -std=c++17 -O2 interface_3d.cpp -o eurobot -I/opt/homebrew/opt/raylib/include -L/opt/homebrew/opt/raylib/lib-lraylib -framework OpenGL -framework Cocoa -framework IOKit -framework CoreVideo
 
 #include "raylib.h"
 #include "raymath.h"
